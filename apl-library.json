@@ -1,0 +1,20 @@
+{
+  "name": "wordsegment",
+  "package": "wordsegment",
+  "version": "1.0.0",
+  "title": "مكتبة wordsegment — مكتبة wordsegment للغة APL للغة APL",
+  "description": "مكتبة wordsegment للغة APL. كلمات عربية للغة APL تلف حزمة wordsegment.",
+  "entry": "wordsegment_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "wordsegment"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "wordsegment"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-wordsegment"
+}
