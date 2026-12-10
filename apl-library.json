@@ -3,7 +3,7 @@
  "package": "wordsegment",
  "version": "1.0.0",
  "title": "مكتبة wordsegment للغة APL",
- "description": "مكتبة wordsegment للغة APL. كلمات عربية للغة APL تلف حزمة wordsegment.",
+ "description": "تقطيع الكلمات الإنجليزية المتصلة بأسماء عربية: الاحتمالات والقواميس.",
  "entry": "wordsegment_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
